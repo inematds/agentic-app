@@ -3,3 +3,6 @@ __pycache__/
 *.pyc
 longrun/
 meu_workflow.json
+
+# anotações de sessão: só nesta máquina, o repositório é público (Nei, 22/12/2026)
+/handoffs/
