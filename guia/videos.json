@@ -1,0 +1,25 @@
+{
+ "versao": 1,
+ "videos": [
+  {
+   "id": "ZIBrakrGeUE",
+   "titulo": "Agente com caixa de chat não basta na empresa #shorts",
+   "data": "2026-10-15",
+   "canal": "",
+   "tipo": "short",
+   "formato": "9:16",
+   "idioma": "pt",
+   "fonte": "manual"
+  },
+  {
+   "id": "TFYpqUu99E0",
+   "titulo": "Agentic app: por que o agente com caixa de chat não basta na sua empresa",
+   "data": "2026-10-15",
+   "canal": "",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "fonte": "manual"
+  }
+ ]
+}
